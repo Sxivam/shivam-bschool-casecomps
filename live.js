@@ -1,6 +1,6 @@
 /* Open competitions on Unstop, refreshed by scripts/update.mjs. Titles, dates and links come straight from Unstop. */
 window.LIVE = {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "source": "unstop.com",
  "items": [
   {
