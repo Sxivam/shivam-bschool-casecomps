@@ -1,6 +1,6 @@
 /* Open competitions on Unstop, refreshed by scripts/update.mjs. Titles, dates and links come straight from Unstop. */
 window.LIVE = {
- "updated": "2026-12-02",
+ "updated": "2026-12-04",
  "source": "unstop.com",
  "items": [
   {
@@ -8,7 +8,7 @@ window.LIVE = {
    "title": "WealthNest National Case Study Challenge 2026",
    "org": "WealthNest",
    "festival": "",
-   "ends": "2026-12-06T00:00:00+05:30",
+   "ends": "2026-12-30T00:00:00+05:30",
    "url": "https://unstop.com/competitions/wealthnest-national-case-study-challenge-2026-wealthnest-1819278",
    "region": "online",
    "match": null,
