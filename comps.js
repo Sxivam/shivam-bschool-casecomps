@@ -62,9 +62,9 @@ window.COMPS = [
   "tier": "premier",
   "schools": "Top 15 (IIMs A/B/C/L/K/I, ISB, XLRI, SPJIMR, FMS, JBIMS, MDI, IIFT...)",
   "team": "3",
-  "mo": 8,
-  "window": "Aug–Sep",
-  "prize": "Cash + PPI + ABG Group Management Trainee (GMT) pipeline",
+  "mo": 7,
+  "window": "Jul–Aug",
+  "prize": "₹9L cash prizes + PPIs/PPOs",
   "perks": [
    "ppi",
    "cash"

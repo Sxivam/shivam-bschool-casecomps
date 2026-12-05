@@ -2,6 +2,36 @@
 window.UPDATES = {
  "runs": [
   {
+   "date": "2026-12-05",
+   "changes": [
+    {
+     "id": "abg-stratos",
+     "name": "ABG Stratos",
+     "field": "mo",
+     "from": 8,
+     "to": 7,
+     "source": "https://unstop.com/competitions/crp-aditya-birla-group-stratos-2026-aditya-birla-group-1703062"
+    },
+    {
+     "id": "abg-stratos",
+     "name": "ABG Stratos",
+     "field": "window",
+     "from": "Aug–Sep",
+     "to": "Jul–Aug",
+     "source": "https://unstop.com/competitions/crp-aditya-birla-group-stratos-2026-aditya-birla-group-1703062"
+    },
+    {
+     "id": "abg-stratos",
+     "name": "ABG Stratos",
+     "field": "prize",
+     "from": "Cash + PPI + ABG Group Management Trainee (GMT) pipeline",
+     "to": "₹9L cash prizes + PPIs/PPOs",
+     "source": "https://unstop.com/competitions/crp-aditya-birla-group-stratos-2026-aditya-birla-group-1703062"
+    }
+   ],
+   "live": 4
+  },
+  {
    "date": "2026-11-25",
    "changes": [],
    "live": 4
@@ -771,5 +801,5 @@ window.UPDATES = {
    "live": 9
   }
  ],
- "last": "2026-11-25"
+ "last": "2026-12-05"
 };
