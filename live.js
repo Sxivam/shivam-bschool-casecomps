@@ -1,6 +1,6 @@
 /* Open competitions on Unstop, refreshed by scripts/update.mjs. Titles, dates and links come straight from Unstop. */
 window.LIVE = {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "source": "unstop.com",
  "items": [
   {
@@ -24,17 +24,6 @@ window.LIVE = {
    "region": "online",
    "match": "reckitt-global",
    "track": "Marketing"
-  },
-  {
-   "id": 1840492,
-   "title": "ONGC Energy Transition Challenge | Sanrakshan 2026, IIM Lucknow",
-   "org": "Indian Institute Of Management (IIM) Lucknow - Noida Campus",
-   "festival": "",
-   "ends": "2026-12-06T14:30:00+05:30",
-   "url": "https://unstop.com/competitions/ongc-energy-transition-challenge-sanrakshan-2026-iim-lucknow-sanrakshan-2026-business-sustainability-concla-1840492",
-   "region": "hybrid",
-   "match": null,
-   "track": "Strategy"
   }
  ]
 };
