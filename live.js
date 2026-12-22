@@ -1,15 +1,15 @@
 /* Open competitions on Unstop, refreshed by scripts/update.mjs. Titles, dates and links come straight from Unstop. */
 window.LIVE = {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "source": "unstop.com",
  "items": [
   {
-   "id": 1861184,
-   "title": "Case Quest",
-   "org": "CracknonTech",
+   "id": 1851107,
+   "title": "Monumentum Case Challenge 2027",
+   "org": "Monumentum (by C4E)",
    "festival": "",
-   "ends": "2026-12-21T23:59:00+05:30",
-   "url": "https://unstop.com/competitions/case-quest-cracknontech-1861184",
+   "ends": "2027-01-25T23:59:00+05:30",
+   "url": "https://unstop.com/competitions/monumentum-case-challenge-2027-monumentum-by-c4e-1851107",
    "region": "online",
    "match": null,
    "track": ""
@@ -32,17 +32,6 @@ window.LIVE = {
    "festival": "",
    "ends": "2026-12-31T23:59:00+05:30",
    "url": "https://unstop.com/competitions/surrogate-entrepreneur-national-case-challenge-2026-national-entrepreneurship-series-2026-think-compete-lea-1842573",
-   "region": "online",
-   "match": null,
-   "track": ""
-  },
-  {
-   "id": 1851107,
-   "title": "Monumentum Case Challenge 2027",
-   "org": "Monumentum (by C4E)",
-   "festival": "",
-   "ends": "2027-01-25T23:59:00+05:30",
-   "url": "https://unstop.com/competitions/monumentum-case-challenge-2027-monumentum-by-c4e-1851107",
    "region": "online",
    "match": null,
    "track": ""
