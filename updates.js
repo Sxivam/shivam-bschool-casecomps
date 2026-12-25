@@ -2,6 +2,44 @@
 window.UPDATES = {
  "runs": [
   {
+   "date": "2026-12-25",
+   "changes": [
+    {
+     "id": "amazon-ace",
+     "name": "Amazon ACE",
+     "field": "mo",
+     "from": 8,
+     "to": 7,
+     "source": "https://unstop.com/competitions/crp-amazon-customer-excellence-ace-challenge-2026-amazon-1709385"
+    },
+    {
+     "id": "amazon-ace",
+     "name": "Amazon ACE",
+     "field": "window",
+     "from": "Aug",
+     "to": "Jul–Aug",
+     "source": "https://unstop.com/competitions/crp-amazon-customer-excellence-ace-challenge-2026-amazon-1709385"
+    },
+    {
+     "id": "tata-imagination",
+     "name": "Tata Imagination Challenge",
+     "field": "edition",
+     "from": "2026 edition (Aug–Nov 2026)",
+     "to": "7th edition = 2026 (winners announced Dec 2026)",
+     "source": "https://www.tata.com/careers/programs/tata-imagination-challenge"
+    },
+    {
+     "id": "maruti-xcelerate",
+     "name": "Maruti Suzuki XCELerate",
+     "field": "edition",
+     "from": "2026 (B-Track + Digital Track)",
+     "to": "2026 (B-Track + Digital Track + E-Track)",
+     "source": "https://unstop.com/college-fests/maruti-suzuki-xcelerate-2026-maruti-suzuki-india-limited-512690"
+    }
+   ],
+   "live": 4
+  },
+  {
    "date": "2026-12-15",
    "changes": [],
    "live": 1
@@ -806,5 +844,5 @@ window.UPDATES = {
    "live": 9
   }
  ],
- "last": "2026-12-15"
+ "last": "2026-12-25"
 };

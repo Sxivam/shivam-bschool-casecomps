@@ -446,8 +446,8 @@ window.COMPS = [
   "tier": "premier",
   "schools": "12+ premier + wildcards",
   "team": "4 (1st-yr full-time MBA)",
-  "mo": 8,
-  "window": "Aug",
+  "mo": 7,
+  "window": "Jul–Aug",
   "prize": "₹2L / ₹1.5L / ₹50K + PPI + Alexa devices",
   "perks": [
    "ppi",
@@ -671,7 +671,7 @@ window.COMPS = [
    "ppi",
    "cash"
   ],
-  "edition": "2026 edition (Aug–Nov 2026)",
+  "edition": "7th edition = 2026 (winners announced Dec 2026)",
   "marquee": true,
   "logo": "logos/tata-group/tata-imagination-challenge_competition.png",
   "orgLogo": "logos/tata-group/tata-group_corporate.svg",
@@ -1190,7 +1190,7 @@ window.COMPS = [
    "ppi",
    "cash"
   ],
-  "edition": "2026 (B-Track + Digital Track)",
+  "edition": "2026 (B-Track + Digital Track + E-Track)",
   "marquee": false,
   "logo": "logos/other-conglomerates/maruti-suzuki-xcelerate_competition.jpeg",
   "orgLogo": "logos/other-conglomerates/maruti-suzuki_corporate.png",
@@ -2228,7 +2228,6 @@ window.COMPS = [
   "blurb": "Axis Bank's campus challenge. Pitch the next big strategic bet for the bank across tech, AI, sustainability, rural banking or marketing. Assessments, campus rounds, semi-finals with mentorship, then a finale before senior leaders.",
   "unstop": "",
   "site": "",
-  "added": "2026-11-05",
-  "isNew": true
+  "added": "2026-11-05"
  }
 ];
