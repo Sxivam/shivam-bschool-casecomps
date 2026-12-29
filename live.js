@@ -1,19 +1,8 @@
 /* Open competitions on Unstop, refreshed by scripts/update.mjs. Titles, dates and links come straight from Unstop. */
 window.LIVE = {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "source": "unstop.com",
  "items": [
-  {
-   "id": 1877276,
-   "title": "Geofleet Last-Mile Challenge: A Hiring Competition",
-   "org": "geofleet.ai",
-   "festival": "",
-   "ends": "2027-01-10T00:00:00+05:30",
-   "url": "https://unstop.com/competitions/geofleet-last-mile-challenge-a-hiring-competition-geofleetai-1877276",
-   "region": "online",
-   "match": null,
-   "track": "Ops"
-  },
   {
    "id": 1819181,
    "title": "Hero Campus Challenge Season 11 | B-Track",
